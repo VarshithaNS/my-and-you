@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Little Surprise 🖤</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top, #30232c, #111111 70%);
+    overflow-x: hidden;
+    color: white;
+}
+
+.card {
+    width: 100%;
+    max-width: 560px;
+    padding: 42px 28px;
+    background: linear-gradient(145deg, #252126, #151416);
+    border: 1px solid #765064;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 0 40px rgba(190, 115, 150, 0.18);
+    position: relative;
+    z-index: 2;
+    animation: appear 1.2s ease;
+}
+
+h1, h2 {
+    font-family: 'Great Vibes', cursive;
+    font-weight: normal;
+    color: #edb9ce;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 55px;
+}
+
+h2 {
+    font-size: 48px;
+}
+
+.intro {
+    color: #dfcbd5;
+    font-size: 16px;
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+button {
+    border: 1px solid #e3a9c1;
+    background: linear-gradient(135deg, #965b76, #bd819d);
+    color: white;
+    padding: 15px 25px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 40px;
+    cursor: pointer;
+    box-shadow: 0 0 22px rgba(220, 150, 180, 0.2);
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 28px rgba(220, 150, 180, 0.4);
+}
+
+.message {
+    display: none;
+    color: #e8dfe4;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    line-height: 2;
+    animation: appear 1.2s ease;
+}
+
+.message p {
+    margin-bottom: 20px;
+}
+
+.highlight {
+    font-family: 'Great Vibes', cursive;
+    color: #efb8cf;
+    font-size: 38px;
+    line-height: 1.5;
+    margin-top: 22px;
+}
+
+.signature {
+    font-family: 'Great Vibes', cursive;
+    color: #d5a5ba;
+    font-size: 27px;
+    margin-top: 24px;
+}
+
+.heart {
+    position: fixed;
+    bottom: -40px;
+    animation: float 9s linear infinite;
+    font-size: 23px;
+    opacity: 0.7;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.heart:nth-child(1) { left: 10%; }
+.heart:nth-child(2) { left: 30%; animation-delay: 2s; }
+.heart:nth-child(3) { left: 70%; animation-delay: 4s; }
+.heart:nth-child(4) { left: 90%; animation-delay: 1s; }
+
+@keyframes float {
+    0% {
+        transform: translateY(0) rotate(0);
+        opacity: 0;
+    }
+    20% { opacity: 0.7; }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(22px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 480px) {
+    .card {
+        padding: 32px 20px;
+    }
+
+    h1 {
+        font-size: 46px;
+    }
+
+    h2 {
+        font-size: 42px;
+    }
+
+    .message {
+        font-size: 15px;
+    }
+
+    .highlight {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="heart">🖤</div>
+<div class="heart">✨</div>
+<div class="heart">💕</div>
+<div class="heart">🖤</div>
+
+<div class="card">
+
+    <div id="welcome">
+
+        <h1>Hey You! 🖤</h1>
+
+        <p class="intro">
+            Someone has a little surprise for you! ✨
+        </p>
+
+        <button onclick="openMessage()">
+            Click on this lokiiiiii 
+        </button>
+
+    </div>
+
+    <div class="message" id="message">
+
+        <h2>Hey you! </h2>
+
+        <p>
+            A very special all the best to you
+            my favvvvv! 🥰
+        </p>
+
+        <p>
+            Don't let exam tension take away your smile.
+            Stay confident, trust your preparation,
+            and give your best. I know you can do well,
+            so just believe in yourself.
+        </p>
+
+        <p>
+            And hey, one more thing! Don't forget
+            to meet me after the exam. I'm waiting
+            for that special photo from you!
+        </p>
+
+        <div class="highlight">
+            All the very best, my ever favvvvv !!!
+        </div>
+
+        <div class="signature">
+            With lots of wishes!
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+function openMessage() {
+    document.getElementById("welcome").style.display = "none";
+    document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
